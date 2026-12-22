@@ -85,7 +85,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Perception) ou de Dextérité (Acrobaties) DD 15.
   - **Voie de la magie :** Utilisation d'un sort de *Pas brumeux* ou de *Porte dimensionnelle*.
 * **Devenir du sacrifice :** **Détruit et perdu à jamais**, même en cas de réussite.
-* **Récompense en cas de Succès :** 2 XP et un composant d'artisanat rare.
+* **Récompense en cas de Succès :** 2 XP et une potion de soin chacun.
 * **Conséquences en cas d'Échec :** L'équipement sacrifié est détruit, et le premier de cordée subit `2d6` dégâts tranchants.
 
 ---
@@ -99,7 +99,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test d'Intelligence (Religion) ou de Sagesse (Sagesse) DD 18.
   - **Voie de la magie :** Utilisation d'un rituel d'*Abjuration* avancée.
 * **Devenir du sacrifice :** **Perdu à jamais** (le personnage reste gravement blessé / les PV max sont perdus).
-* **Récompense en cas de Succès :** 3 XP et un **Artefact de rareté rare ou épique**.
+* **Récompense en cas de Succès :** 3 XP et un **Artefact de rareté rare**.
 * **Conséquences en cas d'Échec :** Le sacrifice lourd est consommé sans contrepartie, et tous les personnages subissent `3d6` dégâts nécrotiques.
 
 ---
@@ -127,7 +127,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Force (Athlétisme) ou de Dextérité (Savoir-faire) DD 12.
   - **Voie de la magie :** Utilisation d'un sort de *Contrôle des flammes*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 1 XP et un bonus temporaire d'arme enflammée (+1 aux dégâts de feu pour l'étage).
+* **Récompense en cas de Succès :** 1 XP et une potion de soin chacun.
 * **Conséquences en cas d'Échec :** L'artisan subit `1d6` dégâts de feu.
 
 ---
@@ -141,7 +141,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Intuition) ou d'Intelligence (Investigation) DD 13.
   - **Voie de la magie :** Utilisation d'un sort de *Vision véidique*.
 * **Devenir du sacrifice :** **Perdu à jamais** dans les abîmes du puits.
-* **Récompense en cas de Succès :** 2 XP et un parchemin de sort de niveau 2 ou 3.
+* **Récompense en cas de Succès :** 2 XP et un parchemin de boule de feu.
 * **Conséquences en cas d'Échec :** L'objet jeté est détruit, et le groupe subit `1d8` dégâts psychiques.
 
 ---
@@ -155,7 +155,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Perception) ou de Constitution (Vigueur) DD 15.
   - **Voie de la magie :** Utilisation d'un sort de *Silence*.
 * **Devenir du sacrifice :** **Remboursé intégralement** (3 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 2 XP, restitution de 3 PI, et résistance temporaire aux dégâts sonores pour l'étage.
+* **Récompense en cas de Succès :** 2 XP, restitution de 3 PI, et potion de soin chacun.
 * **Conséquences en cas d'Échec :** Les 3 PI sont perdues et les personnages subissent un malus de `-2` aux jets de sauvegarde de Sagesse pour le prochain combat.
 
 ---
@@ -169,7 +169,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Dextérité (Acrobaties) ou de Force (Athlétisme) DD 16.
   - **Voie de la magie :** Utilisation d'un sort de *Ralentissement*.
 * **Devenir du sacrifice :** **Perdu à jamais** pour la durée de la run.
-* **Récompense en cas de Succès :** 3 XP et une botte secrète (+2 en Initiative pour l'étage).
+* **Récompense en cas de Succès :** 3 XP et une greater potion de soin chacun.
 * **Conséquences en cas d'Échec :** Le sacrifice de PV max est acté, et le personnage subit `2d8` dégâts tranchants.
 
 ---
@@ -183,7 +183,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Force (Athlétisme) ou de Sagesse (Survie) DD 17.
   - **Voie de la magie :** Utilisation d'un sort de *Rafale de vent* ou de *Contrôle du climat*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 3 XP et un anneau de résistance au vent mineur.
+* **Récompense en cas de Succès :** 3 XP et un artefact peu commun.
 * **Conséquences en cas d'Échec :** Le groupe subit `2d6` dégâts perforants dus aux éclats de pierre.
 
 ---
@@ -211,7 +211,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Constitution (Vigueur) ou de Force (Athlétisme) DD 13.
   - **Voie de la magie :** Utilisation d'un sort de *Création de flamme*.
 * **Devenir du sacrifice :** **Remboursé** (2 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 1 XP, restitution des 2 PI, et une fiole de résistance au froid pour l'étage.
+* **Récompense en cas de Succès :** 1 XP, restitution des 2 PI, et une potion de soin chacun.
 * **Conséquences en cas d'Échec :** Les PI sont perdues et le groupe subit `1d6` dégâts de froid avec une réduction de mouvement de 3 mètres pour le prochain combat.
 
 ---
@@ -225,7 +225,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test d'Intelligence (Investigation) ou de Dextérité (Savoir-faire) DD 16.
   - **Voie de la magie :** Utilisation d'un sort de *Rayon ardent*.
 * **Devenir du sacrifice :** **Détruit et perdu à jamais**.
-* **Récompense en cas de Succès :** 3 XP et un composant lumineux rare.
+* **Récompense en cas de Succès :** 3 XP et une greater potion de soin chacun.
 * **Conséquences en cas d'Échec :** L'objet est détruit et le personnage réalisant le test subit `2d6` dégâts radiants.
 
 ---
@@ -267,7 +267,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Intuition) DD 20 couplé à un test d'Intelligence (Arcanes) DD 18.
   - **Voie de la magie :** Utilisation combinée de sorts de niveau 4 ou supérieur (*Vision véritable* et *Mot de pouvoir*).
 * **Devenir du sacrifice :** L'artefact sacrifié est **totalement détruit et perdu à jamais**, sans aucun remboursement possible (même en cas de succès).
-* **Récompense en cas de Succès :** 3 XP et un **Artefact de rareté légendaire** d'une puissance inouïe.
+* **Récompense en cas de Succès :** 3 XP et un **Artefact de rareté légendaire** .
 * **Conséquences en cas d'Échec :** L'artefact est détruit pour rien, et le groupe subit `4d6` dégâts radiants et psychiques cumulés.
 
 ---
@@ -281,7 +281,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Survie) ou d'Intelligence (Investigation) DD 12.
   - **Voie de la magie :** Utilisation d'un sort de *Localisation d'objet* ou de *Divination mineure*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 1 XP et une carte détaillée de l'étage révélant les salles adjacentes.
+* **Récompense en cas de Succès :** 1 XP et une potion de soin chacun.
 * **Conséquences en cas d'Échec :** Le groupe choisit la mauvaise voie et subit une embuscade mineure au tour suivant (`1d4` dégâts perforants par personnage).
 
 ---
@@ -295,7 +295,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Charisme (Persuasion) ou de Sagesse (Intuition) DD 14.
   - **Voie de la magie :** Utilisation d'un sort de *Zone de vérité*.
 * **Devenir du sacrifice :** **Remboursé en double** (chaque PI versée est rendue x2 en cas de succès). **Perdu à jamais** en cas d'échec.
-* **Récompense en cas de Succès :** 2 XP, remboursement doublé des PI, et un bonus de +1 aux jets de sauvegarde contre le charme pour l'étage.
+* **Récompense en cas de Succès :** 2 XP, remboursement doublé des PI, et un artefact commun.
 * **Conséquences en cas d'Échec :** Les PI sont perdues et les personnages subissent un désavantage à leurs tests de Charisme pour le reste de l'étage.
 
 ---
@@ -323,7 +323,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test d'Intelligence (Histoire) ou de Sagesse (Sagesse) DD 15.
   - **Voie de la magie :** Utilisation d'un sort de *Protection contre le mal et le bien*.
 * **Devenir du sacrifice :** **Détruit et perdu à jamais**.
-* **Récompense en cas de Succès :** 2 XP et un composant d'artisanat rare.
+* **Récompense en cas de Succès :** 2 XP et une greater potion de soin chacun.
 * **Conséquences en cas d'Échec :** L'objet est consumé sans effet, et le groupe subit `2d6` dégâts psychiques dus aux remords amplifiés.
 
 ---
@@ -337,7 +337,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Perception) ou de Constitution (Vigueur) DD 16.
   - **Voie de la magie :** Utilisation d'un sort de *Silence* ou de *Contresort*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 2 XP et un parchemin de sort de niveau 3.
+* **Récompense en cas de Succès :** 2 XP et un parchemin de sort de niveau 3 au choix.
 * **Conséquences en cas d'Échec :** Chaque personnage subit `1d8` dégâts sonores et souffre d'un désavantage aux tests de Sagesse pour son prochain combat.
 
 ---
@@ -365,7 +365,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Intuition) ou d'Intelligence (Investigation) DD 18.
   - **Voie de la magie :** Utilisation d'un sort de *Vision véritable*.
 * **Devenir du sacrifice :** **Remboursé avec intérêt de 50%** (les 8 PI sont restituées augmentées de 4 PI, soit 12 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 3 XP, 12 PI récupérées, et un composant d'artisanat rare.
+* **Récompense en cas de Succès :** 3 XP, 12 PI récupérées, et une greater potion de soin.
 * **Conséquences en cas d'Échec :** Les 8 PI sont englouties à jamais, et le groupe subit `3d6` dégâts de chute amortis de justesse.
 
 ---
@@ -379,7 +379,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Dextérité (Acrobaties) ou de Sagesse (Perception) DD 17.
   - **Voie de la magie :** Utilisation d'un sort de *Dissipation de l'illusion* ou de *Lumière*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 3 XP et un anneau de protection contre les illusions mineures.
+* **Récompense en cas de Succès :** 3 XP et un artefact rare.
 * **Conséquences en cas d'Échec :** Les reflets prennent vie brièvement, infligeant `2d8` dégâts psychiques au groupe.
 
 ---
@@ -407,7 +407,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Charisme (Persuasion) ou d'Intelligence (Religion) DD 12.
   - **Voie de la magie :** Utilisation d'un sort de *Prestidigitation* ou de *Bénédiction*.
 * **Devenir du sacrifice :** **Remboursé intégralement** (2 PI) en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 1 XP, restitution des 2 PI, et un baume de soin mineur.
+* **Récompense en cas de Succès :** 1 XP, restitution des 2 PI, et une potion de soin chacun.
 * **Conséquences en cas d'Échec :** Les 2 PI sont perdues et les statues infligent `1d4` dégâts nécrotiques au personnage en tête.
 
 ---
@@ -421,7 +421,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Dextérité (Acrobaties) ou de Force (Athlétisme) DD 13.
   - **Voie de la magie :** Utilisation d'un sort de *Résistance au vent* ou de *Lévitation*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 2 XP et une potion de vitesse mineure.
+* **Récompense en cas de Succès :** 2 XP et une potion de soin chacun.
 * **Conséquences en cas d'Échec :** Le personnage glisse et subit `1d8` dégâts contondants en se cognant contre les parois.
 
 ---
@@ -435,7 +435,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test d'Intelligence (Arcanes) ou d'Intelligence (Histoire) DD 14.
   - **Voie de la magie :** Utilisation d'un sort de *Déchiffrage magique*.
 * **Devenir du sacrifice :** **Détruit et perdu à jamais**.
-* **Récompense en cas de Succès :** 2 XP et un parchemin de sort de niveau 2.
+* **Récompense en cas de Succès :** 2 XP et un parchemin de sort de niveau 2 au choix.
 * **Conséquences en cas d'Échec :** L'objet est détruit et le groupe subit `1d8` dégâts arcaniques.
 
 ---
@@ -463,7 +463,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Intuition) ou de Charisme (Persuasion) DD 17.
   - **Voie de la magie :** Utilisation d'un sort de *Protection contre le mal*.
 * **Devenir du sacrifice :** **Remboursé et doublé (10 PI récupérées)** en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 3 XP, 10 PI restituées, et une bénédiction de résistance aux dégâts radiants pour l'étage.
+* **Récompense en cas de Succès :** 3 XP, 10 PI restituées, et une Greater potion de soin chacun.
 * **Conséquences en cas d'Échec :** Les 5 PI sont perdues et le groupe subit `2d6` dégâts acides.
 
 ---
@@ -477,7 +477,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Constitution (Vigueur) ou d'Intelligence (Arcanes) DD 18.
   - **Voie de la magie :** Utilisation d'un sort de *Création d'eau* ou de *Protection contre les éléments*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 3 XP et un composant d'artisanat rare.
+* **Récompense en cas de Succès :** 3 XP et une greater potion de soin chacun.
 * **Conséquences en cas d'Échec :** Le groupe subit `2d8` dégâts de feu et de force combinés.
 
 ---

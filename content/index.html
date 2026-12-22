@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infernity — Gestionnaire de Run & Hub (D&D 5e)</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        infernal: {
+                            900: '#0f0505',
+                            800: '#1a0808',
+                            700: '#2c1010',
+                            600: '#4a1515',
+                            500: '#7f1d1d',
+                            400: '#b91c1c',
+                            300: '#ef4444',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Animation CSS type CS:GO case opening / roulette */
+        @keyframes rouletteSpin {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-70%); }
+        }
+        @keyframes bounceLimited {
+            0%, 100% { transform: translateY(0); }
+            25% { transform: translateY(-8px); }
+            50% { transform: translateY(0); }
+            75% { transform: translateY(-4px); }
+        }
+        .roulette-container {
+            overflow: hidden;
+            position: relative;
+        }
+        .roulette-track {
+            display: flex;
+            gap: 1rem;
+            transition: transform 4s cubic-bezier(0.15, 0.85, 0.15, 1);
+        }
+        .roulette-pointer {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: #ef4444;
+            transform: translateX(-50%);
+            z-index: 20;
+            box-shadow: 0 0 10px #ef4444;
+        }
+        .roulette-pointer::before {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: -6px;
+            border-left: 8px solid transparent;
+            border-right: 8px solid transparent;
+            border-top: 10px solid #ef4444;
+        }
+    </style>
+</head>
+<body class="bg-infernal-900 text-stone-200 min-h-screen font-sans selection:bg-red-900 selection:text-white">
+
+    <!-- Header & Navigation -->
+    <header class="bg-infernal-800 border-b border-infernal-600 sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center space-x-3">
+                <div class="bg-infernal-600 p-2.5 rounded-lg border border-red-500/30 text-red-400 shadow-inner">
+                    <i class="fa-solid fa-fire-flame-curved text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-black tracking-wider text-white flex items-center gap-2">
+                        INFERNITY <span class="text-xs px-2 py-0.5 rounded bg-red-900/80 text-red-200 border border-red-700">D&D 5e Roguelike</span>
+                    </h1>
+                    <p class="text-xs text-stone-400">Plateforme de Gestion & Portail Joueurs</p>
+                </div>
+            </div>
+
+            <!-- Onglets de Navigation -->
+            <div class="flex items-center space-x-2 bg-infernal-900 p-1.5 rounded-xl border border-infernal-700 overflow-x-auto">
+                <button onclick="switchTab('hub')" id="btn-hub" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all bg-red-800 text-white shadow whitespace-nowrap">
+                    <i class="fa-solid fa-house-chimney mr-1.5"></i>Hub & Loadout
+                </button>
+                <button onclick="switchTab('dungeon')" id="btn-dungeon" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all text-stone-400 hover:text-white hover:bg-infernal-700 whitespace-nowrap">
+                    <i class="fa-solid fa-map-location-dot mr-1.5"></i>Donjon (Parcours)
+                </button>
+                <button onclick="switchTab('loot')" id="btn-loot" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all text-stone-400 hover:text-white hover:bg-infernal-700 whitespace-nowrap">
+                    <i class="fa-solid fa-gem mr-1.5"></i>Tirage de Butin
+                </button>
+                <button onclick="switchTab('codex')" id="btn-codex" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all text-stone-400 hover:text-white hover:bg-infernal-700 whitespace-nowrap">
+                    <i class="fa-solid fa-book-skull mr-1.5"></i>Codex
+                </button>
+                <button onclick="switchTab('companions')" id="btn-companions" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all text-stone-400 hover:text-white hover:bg-infernal-700 whitespace-nowrap">
+                    <i class="fa-solid fa-feather-pointed mr-1.5"></i>Compagnons
+                </button>
+                <button onclick="switchTab('quests')" id="btn-quests" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all text-stone-400 hover:text-white hover:bg-infernal-700 whitespace-nowrap">
+                    <i class="fa-solid fa-scroll mr-1.5"></i>Quêtes
+                </button>
+                <button onclick="switchTab('mj')" id="btn-mj" class="px-3 py-2 rounded-lg text-xs font-semibold transition-all text-stone-400 hover:text-white hover:bg-infernal-700 border border-transparent hover:border-red-500/50 whitespace-nowrap">
+                    <i class="fa-solid fa-chess-board mr-1.5"></i>Outils MJ <span id="mj-lock-icon" class="ml-1 text-xs text-amber-400"><i class="fa-solid fa-lock"></i></span>
+                </button>
+            </div>
+
+            <!-- Affichage Pièces Infernales (Collectif) & Actions -->
+            <div class="flex items-center space-x-3">
+                <div class="bg-infernal-900 border border-amber-500/40 px-3 py-1.5 rounded-xl flex items-center gap-2">
+                    <i class="fa-solid fa-coins text-amber-400"></i>
+                    <span class="text-xs text-stone-400 font-medium">PI :</span>
+                    <span id="global-coins-display" class="text-amber-400 font-black text-sm">50</span>
+                </div>
+                <button onclick="exportSave()" title="Exporter la sauvegarde JSON" class="bg-infernal-700 hover:bg-infernal-600 text-stone-300 p-2 rounded-lg text-xs font-medium border border-infernal-600 transition">
+                    <i class="fa-solid fa-download"></i>
+                </button>
+                <label title="Importer une sauvegarde JSON" class="bg-infernal-700 hover:bg-infernal-600 text-stone-300 p-2 rounded-lg text-xs font-medium border border-infernal-600 transition cursor-pointer">
+                    <i class="fa-solid fa-upload"></i>
+                    <input type="file" id="import-file" accept=".json" onchange="importSave(event)" class="hidden">
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <!-- Modal d'authentification MJ -->
+    <div id="mj-auth-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-infernal-800 border border-red-900/60 rounded-2xl p-6 max-w-md w-full shadow-2xl">
+            <div class="text-center mb-4">
+                <div class="inline-flex p-3 rounded-full bg-red-900/40 text-red-400 mb-2 border border-red-700/50">
+                    <i class="fa-solid fa-user-shield text-2xl"></i>
+                </div>
+                <h3 class="text-lg font-bold text-white">Accès Réservé au Maître du Jeu</h3>
+                <p class="text-xs text-stone-400 mt-1">Entrez le code secret pour accéder au tableau de bord MJ.</p>
+            </div>
+            <form onsubmit="verifyMjPin(event)" class="space-y-4">
+                <div>
+                    <input type="password" id="mj-pin-input" placeholder="Code secret" class="w-full bg-infernal-900 border border-infernal-600 rounded-xl px-4 py-3 text-white placeholder-stone-500 focus:outline-none focus:border-red-500 text-center tracking-widest text-lg">
+                    <p id="mj-auth-error" class="text-xs text-red-400 mt-1.5 text-center hidden">Code erroné.</p>
+                </div>
+                <div class="flex space-x-3">
+                    <button type="button" onclick="closeMjAuth()" class="flex-1 bg-infernal-700 hover:bg-infernal-600 text-stone-300 py-2.5 rounded-xl text-sm font-medium transition">Annuler</button>
+                    <button type="submit" class="flex-1 bg-red-800 hover:bg-red-700 text-white py-2.5 rounded-xl text-sm font-bold transition shadow">Entrer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 py-6">
+
+        <!-- ================= SECTION 1: HUB PERMANENT & LOADOUT ================= -->
+        <section id="tab-hub" class="space-y-6">
+            <div class="bg-infernal-800/90 border border-infernal-700 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6 pb-4 border-b border-infernal-700">
+                    <div>
+                        <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                            <i class="fa-solid fa-dungeon text-red-500"></i> Le Hub d'Infernity
+                        </h2>
+                        <p class="text-sm text-stone-400">Consultez l'état du Hub, le coût des améliorations et préparez vos loadouts.</p>
+                    </div>
+
+                    <!-- Grille des Améliorations Permanentes -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8" id="hub-upgrades-grid">
+                        <!-- Généré dynamiquement par JS -->
+                    </div>
+
+                    <!-- Simulateur de Loadout / Préparation de Run -->
+                    <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-6">
+                        <h3 class="text-lg font-bold text-white mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-shield-halved text-red-500"></i> Simulateur de Loadout avant Run
+                        </h3>
+                        <p class="text-xs text-stone-400 mb-4">Sélectionnez vos artefacts (sacrifiés au préalable) et passifs (achetés définitivement au Hub).</p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Artefacts sélectionnés -->
+                            <div class="bg-infernal-800 p-4 rounded-xl border border-infernal-700">
+                                <div class="flex justify-between items-center mb-3">
+                                    <h4 class="font-bold text-sm text-white flex items-center gap-2">
+                                        <i class="fa-solid fa-ring text-purple-400"></i> Artefacts de Départ
+                                    </h4>
+                                    <span class="text-xs bg-infernal-700 px-2.5 py-1 rounded text-stone-300"><span id="selected-artifacts-count">0</span> / <span id="max-artifact-slots-label">1</span> emplacements</span>
+                                </div>
+                                <div id="loadout-artifacts-list" class="space-y-2 max-h-48 overflow-y-auto pr-1">
+                                    <!-- Rempli dynamiquement -->
+                                </div>
+                            </div>
+
+                            <!-- Passifs sélectionnés -->
+                            <div class="bg-infernal-800 p-4 rounded-xl border border-infernal-700">
+                                <div class="flex justify-between items-center mb-3">
+                                    <h4 class="font-bold text-sm text-white flex items-center gap-2">
+                                        <i class="fa-solid fa-feather text-blue-400"></i> Passifs de Départ
+                                    </h4>
+                                    <span class="text-xs bg-infernal-700 px-2.5 py-1 rounded text-stone-300"><span id="selected-passives-cost">0</span> / <span id="max-passive-budget-label">3</span> points</span>
+                                </div>
+                                <div id="loadout-passives-list" class="space-y-2 max-h-48 overflow-y-auto pr-1">
+                                    <!-- Rempli dynamiquement -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-dungeon" class="space-y-6 hidden">
+            <div class="bg-infernal-800/90 border border-infernal-700 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6 pb-4 border-b border-infernal-700">
+                    <div>
+                        <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                            <i class="fa-solid fa-map-location-dot text-red-500"></i> Carte du Donjon (Parcours Actif)
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Zone d'affichage visuel de la carte du donjon -->
+                <div id="dungeon-map-container" class="bg-infernal-900 border border-infernal-700 rounded-xl p-6 min-h-[450px] overflow-x-auto flex flex-col items-center justify-center">
+                    <div class="text-center text-stone-500 py-16 italic text-sm">
+                        Aucun parcours généré pour le moment. Le Maître du Jeu doit préparer l'étage depuis ses outils.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION : TIRAGE DE BUTIN (NOUVEL ONGLET) ================= -->
+        <section id="tab-loot" class="space-y-6 hidden">
+            <div class="bg-infernal-800/90 border border-amber-500/30 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6 pb-4 border-b border-infernal-700">
+                    <div>
+                        <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                            <i class="fa-solid fa-gem text-amber-400"></i> Salle de Tirage de Butin & Récompenses de Boss
+                        </h2>
+                        <p class="text-sm text-stone-400">Tirez des artefacts selon l'étage et la difficulté, ou ouvrez les coffres de boss (3 passifs d'une même rareté).</p>
+                    </div>
+                </div>
+
+                <!-- Panneau de contrôle du tirage -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                    <!-- Tirage Artefact Post-Combat -->
+                    <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-5 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-bold text-white text-base mb-3 flex items-center gap-2">
+                                <i class="fa-solid fa-ring text-purple-400"></i> Tirage d'Artefact Post-Combat
+                            </h3>
+                            <div class="space-y-3 mb-4">
+                                <div>
+                                    <label class="block text-xs text-stone-400 mb-1">Étage actuel :</label>
+                                    <select id="loot-floor-select" class="w-full bg-infernal-800 border border-infernal-600 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500">
+                                        <option value="1" selected>Étage 1</option>
+                                        <option value="2">Étage 2</option>
+                                        <option value="3">Étage 3</option>
+                                        <option value="4">Étage 4</option>
+                                        <option value="5">Étage 5</option>
+                                        <option value="6">Étage 6</option>
+                                        <option value="7">Étage 7</option>
+                                        <option value="8">Étage 8</option>
+                                        <option value="9">Étage 9</option>
+                                        <option value="10">Étage 10</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-stone-400 mb-1">Difficulté du combat :</label>
+                                    <select id="loot-difficulty" class="w-full bg-infernal-800 border border-infernal-600 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500">
+                                        <option value="Facile">Facile</option>
+                                        <option value="Moyen" selected>Moyen</option>
+                                        <option value="Difficile">Difficile</option>
+                                    </select>
+                                </div>
+                                <button onclick="rollLootRoulette()" class="w-full bg-amber-700 hover:bg-amber-600 text-white py-3 rounded-lg text-sm font-bold shadow-lg transition flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-dice text-lg animate-spin"></i> Lancer le Tirage d'Artefact (Roulette)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Récompense de Boss (3 Passifs) -->
+                        <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-5 flex flex-col justify-between">
+                            <div>
+                                <h3 class="font-bold text-white text-base mb-3 flex items-center gap-2">
+                                    <i class="fa-solid fa-crown text-amber-400"></i> Coffre de Boss (3 Passifs)
+                                </h3>
+                                <div class="space-y-3 mb-4">
+                                    <div>
+                                        <label class="block text-xs text-stone-400 mb-1">Étage du Boss vaincu :</label>
+                                        <select id="boss-floor-select" class="w-full bg-infernal-800 border border-infernal-600 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-amber-500">
+                                            <option value="1" selected>Étage 1</option>
+                                            <option value="2">Étage 2</option>
+                                            <option value="3">Étage 3</option>
+                                            <option value="4">Étage 4</option>
+                                            <option value="5">Étage 5</option>
+                                            <option value="6">Étage 6</option>
+                                            <option value="6">Étage 6</option>
+                                            <option value="7">Étage 7</option>
+                                            <option value="7">Étage 7</option>
+                                            <option value="8">Étage 8</option>
+                                            <option value="8">Étage 8</option>
+                                            <option value="9">Étage 9</option>
+                                            <option value="10">Étage 10 (Boss Final)</option>
+                                        </select>
+                                    </div>
+                                    <div class="pt-6">
+                                        <button onclick="rollBossPassives()" class="w-full bg-red-800 hover:bg-red-700 text-white py-3 rounded-lg text-sm font-bold shadow-lg transition flex items-center justify-center gap-2">
+                                            <i class="fa-solid fa-gift text-lg"></i> Ouvrir le Coffre du Boss (3 Passifs)
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zone d'animation & de résultat de la roulette / coffre -->
+                <div id="loot-animation-container" class="bg-infernal-950 border border-infernal-700 rounded-xl p-6 min-h-[220px] flex flex-col items-center justify-center relative">
+                    <span class="text-xs text-stone-500 italic">Choisissez un type de tirage ci-dessus pour lancer l'animation de récompense.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 2: CODEX (ARTEFACTS & PASSIFS) ================= -->
+        <section id="tab-codex" class="space-y-6 hidden">
+            <div class="bg-infernal-800/90 border border-infernal-700 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6 pb-4 border-b border-infernal-700">
+                    <div>
+                        <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                            <i class="fa-solid fa-book-skull text-red-500"></i> Codex d'Infernity
+                        </h2>
+                        <p class="text-sm text-stone-400">Catalogue officiel complet</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <select id="codex-type-filter" onchange="renderCodex()" class="bg-infernal-900 border border-infernal-600 rounded-xl px-4 py-2 text-sm text-stone-200 focus:outline-none focus:border-red-500">
+                            <option value="artifacts">Artefacts</option>
+                            <option value="passives">Passifs</option>
+                        </select>
+                        <select id="codex-rarity-filter" onchange="renderCodex()" class="bg-infernal-900 border border-infernal-600 rounded-xl px-4 py-2 text-sm text-stone-200 focus:outline-none focus:border-red-500">
+                            <option value="all">Toutes les raretés</option>
+                            <option value="Commun">Commun</option>
+                            <option value="Peu commun">Peu commun</option>
+                            <option value="Rare">Rare</option>
+                            <option value="Épique">Épique</option>
+                            <option value="Légendaire">Légendaire</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Liste du Codex -->
+                <div id="codex-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <!-- Rempli par JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 3: COMPAGNONS ================= -->
+        <section id="tab-companions" class="space-y-6 hidden">
+            <div class="bg-infernal-800/90 border border-infernal-700 rounded-2xl p-6 shadow-xl">
+                <div class="mb-6 pb-4 border-b border-infernal-700">
+                    <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                        <i class="fa-solid fa-feather-pointed text-amber-500"></i> Camp des Compagnons
+                    </h2>
+                    <p class="text-sm text-stone-400">Compagnons découverts et améliorations de camps.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="companions-grid">
+                    <!-- Rempli par JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 4: QUÊTES ================= -->
+        <section id="tab-quests" class="space-y-6 hidden">
+            <div class="bg-infernal-800/90 border border-infernal-700 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6 pb-4 border-b border-infernal-700">
+                    <div>
+                        <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                            <i class="fa-solid fa-scroll text-amber-500"></i> Registre des Quêtes Collectives de la Run
+                        </h2>
+                        <p class="text-sm text-stone-400">Les 5 quêtes actives pour la run en cours (tirées par le MJ avec au moins 1 Facile, 1 Moyenne, 1 Difficile).</p>
+                    </div>
+                    <div id="mj-quest-draw-btn-container">
+                        <!-- Bouton de tirage MJ si mode MJ actif -->
+                    </div>
+                </div>
+
+                <div id="active-quests-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Rempli par JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION 5: OUTILS MJ ================= -->
+        <section id="tab-mj" class="space-y-6 hidden">
+            <div class="bg-infernal-800/90 border border-red-900/50 rounded-2xl p-6 shadow-xl">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-6 pb-4 border-b border-infernal-700">
+                    <div>
+                        <h2 class="text-2xl font-black text-white flex items-center gap-2">
+                            <i class="fa-solid fa-chess-board text-red-500"></i> Tableau de Bord Maître du Jeu
+                        </h2>
+                        <p class="text-sm text-stone-400">Gérez l'économie (PI), le tirage des 5 quêtes de run, les sacrifices et les compagnons.</p>
+                    </div>
+                    <button onclick="lockMj()" class="bg-infernal-700 hover:bg-infernal-600 text-amber-400 px-3 py-2 rounded-xl text-xs font-semibold border border-infernal-600 flex items-center gap-2">
+                        <i class="fa-solid fa-lock"></i> Verrouiller la vue MJ
+                    </button>
+                </div>
+
+                <!-- Gestionnaire de Pièces Infernales (PI) -->
+                <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-5 mb-6 flex flex-wrap justify-between items-center gap-4">
+                    <div>
+                        <h3 class="font-bold text-white text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-coins text-amber-400"></i> Trésor Collectif (Pièces Infernales)
+                        </h3>
+                        <p class="text-xs text-stone-400">Définissez précisément le montant de PI des joueurs.</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <input type="number" id="mj-coins-input" class="w-28 bg-infernal-800 border border-infernal-600 rounded-lg px-3 py-1.5 text-amber-400 font-black text-center text-sm focus:outline-none focus:border-amber-500" value="50">
+                        <button onclick="setMjCoinsFromInput()" class="bg-amber-700 hover:bg-amber-600 text-white px-4 py-1.5 rounded-lg text-xs font-bold transition shadow">Définir</button>
+                    </div>
+                </div>
+
+                <!-- Outil Tirage des Quêtes de Run -->
+                <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-5 mb-6">
+                    <div class="flex flex-wrap justify-between items-center gap-4 mb-3">
+                        <div>
+                            <h3 class="font-bold text-white text-base flex items-center gap-2">
+                                <i class="fa-solid fa-scroll text-amber-500"></i> Tirage des 5 Quêtes Collectives de la Run
+                            </h3>
+                            <p class="text-xs text-stone-400">Tire aléatoirement 5 quêtes garantissant au moins 1 Facile, 1 Moyenne et 1 Difficile.</p>
+                        </div>
+                        <button onclick="mjRollRunQuests()" class="bg-amber-700 hover:bg-amber-600 text-white px-4 py-2 rounded-lg text-xs font-bold shadow transition flex items-center gap-2">
+                            <i class="fa-solid fa-dice"></i> Tirer les 5 Quêtes de Run
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Grille de Validation MJ des Améliorations Hub -->
+                <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-5 mb-6">
+                    <h3 class="font-bold text-white text-base mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-store text-red-400"></i> Validation des Améliorations Hub & Achats
+                    </h3>
+                    <p class="text-xs text-stone-400 mb-4">Le MJ peut ici augmenter ou réduire le niveau d'une amélioration permanente.</p>
+                    <div id="mj-hub-controls" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <!-- Rempli par JS -->
+                    </div>
+                </div>
+
+                <!-- Générateur de Donjon -->
+                <div class="bg-infernal-900 border border-infernal-700 rounded-xl p-5">
+                    <div class="flex flex-wrap justify-between items-center gap-4 mb-4">
+                        <h3 class="font-bold text-white text-base flex items-center gap-2">
+                            <i class="fa-solid fa-route text-red-400"></i> Générateur de Parcours (Étage 1 à 10)
+                        </h3>
+                        <div class="flex items-center gap-3">
+                            <select id="dungeon-floor" class="bg-infernal-800 border border-infernal-600 rounded-lg px-3 py-1.5 text-sm text-white focus:outline-none focus:border-red-500">
+                                <option value="1">Étage 1</option>
+                                <option value="2">Étage 2</option>
+                                <option value="3">Étage 3</option>
+                                <option value="4">Étage 4</option>
+                                <option value="5">Étage 5</option>
+                                <option value="6">Étage 6</option>
+                                <option value="6">Étage 6</option>
+                                <option value="7">Étage 7</option>
+                                <option value="7">Étage 7</option>
+                                <option value="8">Étage 8</option>
+                                <option value="9">Étage 9</option>
+                                <option value="10">Étage 10 (Boss Final)</option>
+                            </select>
+                            <button onclick="generateDungeon()" class="bg-red-800 hover:bg-red-700 text-white px-4 py-1.5 rounded-lg text-sm font-bold shadow transition">
+                                Générer l'Étage
+                            </button>
+                        </div>
+                    </div>
+                    <div id="dungeon-output" class="bg-infernal-800/80 border border-infernal-700 rounded-xl p-4 min-h-[300px] overflow-x-auto space-y-3">
+                        <div class="text-center text-stone-500 py-16 italic text-sm">
+                            Cliquez sur "Générer l'Étage" pour créer le parcours procédural.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JavaScript Application Modules -->
+    <script src="js/data/artifacts.js"></script>
+    <script src="js/data/passives.js"></script>
+    <script src="js/data/quests.js"></script>
+    <script src="js/data/companions.js"></script>
+    <script src="js/data/upgrades.js"></script>
+    <script src="js/data/catalogs.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

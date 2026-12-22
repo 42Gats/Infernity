@@ -182,28 +182,13 @@ Chaque salle normale générée fait l'objet d'un tirage pondéré indépendant.
 |Combat facile|10|
 |Combat moyen|10|
 |Combat difficile|10|
-|Défi|1|
+|Défi|2|
 |Sacrifice d'artefact|1|
-|Repos|1|
-|Mystère|2|
+|Repos|2|
+|Mystère|1|
 |Résurrection|0,5|
 
-Le poids total est de 45,5.
-
-Les probabilités théoriques de génération sont donc :
-
-|Catégorie|Probabilité|
-|---|---|
-|Combat (toutes difficultés)|65,9 %|
-|Défi|6,6 %|
-|Sacrifice d'artefact|6,6 %|
-|Repos|6,6 %|
-|Mystère|13,2 %|
-|Résurrection|3,3 %|
-
-Les catégories Combat facile, moyen et difficile possèdent chacune une probabilité individuelle de 22 %.
-
-Ces valeurs constituent les probabilités de génération d'une salle, et non les proportions garanties sur un étage. Les résultats peuvent varier considérablement d'un étage à l'autre.
+Le poids total est de 36,5.
 
 Le Boss et le Sanctuaire sont exclus de ce système de poids, car leur emplacement est fixe.
 

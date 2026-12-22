@@ -65,7 +65,6 @@
 | **Bouclier +1**                 | Commun | Défensif   | +1 CA supplémentaire en plus du bonus de base du bouclier. _(Objet DnD)_                                                               |
 | **Armure de cuir +1**           | Commun | Défensif   | Armure légère magique. +1 CA. _(Objet DnD)_                                                                                            |
 | **Cotte de mailles +1**         | Commun | Défensif   | Armure intermédiaire magique. +1 CA. _(Objet DnD)_                                                                                     |
-| **Potion de soins**             | Commun | Ressources | Consommable. Action : le porteur ou une créature adjacente récupère 2d4 + 2 PV. L'artefact est consommé après usage. _(Objet DnD)_     |
 | **Pierre de soin**              | Commun | Ressources | Une fois par étage, par une action Bonus, le porteur récupère 1d6 PV.                                                                  |
 | **Anneau de protection**        | Commun | Défensif   | +1 CA et +1 à tous les jets de sauvegarde. _(Objet DnD)_                                                                               |
 | **Collier de résistance**       | Commun | Défensif   | +1 à un jet de sauvegarde de son choix (défini à l'équipement). _(Objet DnD)_                                                          |
