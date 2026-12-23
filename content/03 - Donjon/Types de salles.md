@@ -179,16 +179,16 @@ Chaque salle normale générée fait l'objet d'un tirage pondéré indépendant.
 
 |Catégorie|Poids|
 |---|---|
-|Combat facile|10|
-|Combat moyen|10|
-|Combat difficile|10|
-|Défi|2|
-|Sacrifice d'artefact|1|
+|Combat facile|9|
+|Combat moyen|9|
+|Combat difficile|9|
+|Défi|2,5|
+|Sacrifice d'artefact|1,5|
 |Repos|2|
-|Mystère|1|
+|Mystère|1,5|
 |Résurrection|0,5|
 
-Le poids total est de 36,5.
+Le poids total est de 35, soit environ 77 % de salles de combat, 7 % de défis, 6 % de repos, 4 % de sacrifices, 4 % de mystères et 1,4 % de résurrections.
 
 Le Boss et le Sanctuaire sont exclus de ce système de poids, car leur emplacement est fixe.
 
