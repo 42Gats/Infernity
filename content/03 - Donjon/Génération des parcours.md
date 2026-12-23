@@ -141,13 +141,12 @@ Les joueurs ne connaissent pas nécessairement l'intégralité du parcours gén�
 
 Ils voient :
 
-- Les salles directement accessibles depuis leur position actuelle.
-- Le type de chacune de ces salles.
-- Les connexions visibles entre les salles connues.
+- La structure du parcours et ses connexions.
+- Le type des salles situées jusqu'à **deux nœuds** devant leur position actuelle (vision de base).
 
-Les salles plus éloignées restent inconnues tant qu'elles ne sont pas révélées par la progression normale ou par une capacité particulière.
+Le type des salles plus éloignées reste inconnu tant qu'elles ne sont pas révélées par la progression normale ou par une capacité particulière.
 
-L'Éclaireur peut étendre cette visibilité en révélant des salles supplémentaires en profondeur, selon le niveau de son camp.
+L'Éclaireur étend cette visibilité **par-dessus la vision de base** : il révèle le type des salles supplémentaires en profondeur, selon le niveau de son camp (vision totale de 2 + niveau du camp nœuds).
 
 La génération du parcours doit donc conserver les informations nécessaires à son affichage progressif, sans révéler automatiquement l'intégralité du donjon.
 

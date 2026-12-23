@@ -82,7 +82,7 @@ Les probabilités d'apparition, la puissance des effets et la fréquence des sal
 
 ## Probabilités d'obtention
 
-Chaque salle de combat ordinaire effectue un unique tirage pour déterminer le résultat concernant les artefacts. Le résultat peut être l'absence d'artefact ou l'obtention d'un artefact de l'une des cinq raretés.
+Chaque salle de combat ordinaire effectue un unique tirage pour déterminer la rareté de l'artefact obtenu : un artefact est toujours obtenu, il n'y a pas de résultat « aucun » (son ancienne probabilité est convertie en artefact commun garanti, les autres raretés étant inchangées).
 
 Les probabilités dépendent de l'étage et de la difficulté du combat.
 
@@ -92,8 +92,7 @@ Les probabilités dépendent de l'étage et de la difficulté du combat.
 
 |Résultat|Facile|Moyen|Difficile|
 |---|---|---|---|
-|Aucun artefact|60 %|50 %|40 %|
-|Commun|30 %|32 %|32 %|
+|Commun|90 %|82 %|72 %|
 |Peu commun|9 %|14 %|20 %|
 |Rare|0,9 %|3,5 %|6 %|
 |Épique|0,09 %|0,45 %|1,8 %|
@@ -104,8 +103,7 @@ Les probabilités dépendent de l'étage et de la difficulté du combat.
 
 |Résultat|Facile|Moyen|Difficile|
 |---|---|---|---|
-|Aucun artefact|20 %|12 %|5 %|
-|Commun|25 %|22 %|15 %|
+|Commun|45 %|34 %|20 %|
 |Peu commun|25 %|25 %|25 %|
 |Rare|18 %|23 %|27 %|
 |Épique|9 %|13 %|18 %|
