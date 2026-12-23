@@ -35,42 +35,42 @@ Ces deux sources récompensent des comportements complémentaires : avancer dans
 
 À la fin d'une run, l'équipe reçoit une récompense liée à sa progression dans le donjon.
 
-La formule de base est :
+La formule est :
 
-`PI de progression = 15 × (F - 1) + S`
+`PI de progression = min(15 × (F - 1) + S, 2 × N)`
 
 Avec :
 
 - `F` : numéro du dernier étage atteint.
 - `S` : numéro de la dernière salle terminée sur cet étage, de 1 à 10.
+- `N` : nombre de salles réellement terminées pendant la run.
 
 Une salle est considérée comme terminée lorsque son contenu a été résolu. Le simple fait d'y entrer ne suffit pas.
 
-|Progression atteinte|Pièces infernales|
+Le plafond de **2 PI par salle terminée** garantit qu'on ne gagne jamais de pièces pour des salles qui n'ont pas été jouées : il ne change rien aux runs normales depuis l'étage 1, mais il empêche de « farmer » les étages profonds via le téléporteur, tout en valorisant les salles profondes (2 PI par salle) par rapport aux salles de début de donjon.
+
+**Bonus de premier étage.** Si la run se termine à l'étage 1, l'équipe reçoit en plus **1 PI par tranche de 2 salles terminées** (arrondi au supérieur), pour adoucir le début de l'aventure sans récompenser les runs suicidaires.
+
+|Progression atteinte (départ étage 1)|Pièces infernales|
 |---|---|
-|Étage 1, salle 1|1 PI|
-|Étage 1, salle 6|6 PI|
-|Étage 1, salle 10|10 PI|
+|Étage 1, salle 1|2 PI (1 + bonus 1)|
+|Étage 1, salle 6|9 PI (6 + bonus 3)|
+|Étage 1, salle 10|15 PI (10 + bonus 5)|
 |Étage 2, salle 1|16 PI|
 |Étage 2, salle 10|25 PI|
-|Étage 3, salle 2|32 PI|
 |Étage 3, salle 10|40 PI|
-|Étage 4, salle 10|55 PI|
 |Étage 5, salle 10|70 PI|
-
-Cette formule valorise la progression vers les étages les plus profonds. Elle garantit également qu'une run qui échoue tôt rapporte tout de même quelques pièces infernales.
+|Étage 10, salle 10|145 PI|
 
 #### Cas particuliers
 
 **Téléporteur**
 
-Lorsqu'une run commence à un étage avancé grâce au téléporteur, la récompense de progression est calculée à partir de la position réellement atteinte, selon la formule générale.
-
-Les salles ignorées ne donnent pas de récompense individuelle. Les récompenses de fin d'étage déjà acquises grâce aux boss vaincus restent applicables, conformément aux règles du téléporteur.
+Lorsqu'une run commence à un étage avancé grâce au téléporteur, la même formule s'applique : le plafond de 2 PI par salle terminée fait que seules les salles réellement jouées rapportent des pièces. Exemples : départ à l'étage 7 et défaite dès la salle 1 = 2 PI ; départ à l'étage 7 et boss de l'étage 9 vaincu (30 salles) = 60 PI. Le téléporteur est donc un choix entre gain de temps et gain de pièces, pas un moyen de farmer.
 
 **Raccourcis**
 
-Les raccourcis achetés pendant une run ne donnent pas de récompense pour les salles ignorées. La progression en pièces infernales est calculée à partir de la position réellement atteinte.
+Les raccourcis achetés pendant une run ne donnent pas de récompense pour les salles ignorées : le plafond de 2 PI par salle terminée s'applique de la même manière.
 
 ### 3.2. Récompenses des quêtes collectives
 
@@ -80,9 +80,9 @@ Chaque quête possède un niveau de difficulté qui détermine sa récompense. L
 
 |Difficulté de la quête|Récompense|
 |---|---|
-|Facile|5 PI|
-|Moyenne|10 PI|
-|Difficile|15 PI|
+|Facile|10 PI|
+|Moyenne|20 PI|
+|Difficile|30 PI|
 
 Les quêtes doivent encourager des choix et des comportements différents : explorer certaines salles, vaincre des adversaires, découvrir des informations ou accomplir des objectifs particuliers.
 
@@ -102,11 +102,11 @@ Les utilisations disponibles dépendent des améliorations permanentes achetées
 
 Une équipe atteint l'étage 3, salle 6, et termine deux quêtes moyennes ainsi qu'une quête difficile.
 
-- Progression : `15 × (3 - 1) + 6 = 36 PI`
-- Deux quêtes moyennes : `2 × 10 = 20 PI`
-- Une quête difficile : `15 PI`
+- Progression : `min(15 × (3 - 1) + 6, 2 × 26) = 36 PI`
+- Deux quêtes moyennes : `2 × 20 = 40 PI`
+- Une quête difficile : `30 PI`
 
-**Total gagné : 71 PI.**
+**Total gagné : 106 PI.**
 
 Les pièces infernales sont ajoutées au total permanent de l'équipe à la fin de la run.
 
