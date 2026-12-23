@@ -47,9 +47,9 @@ Les contraintes de difficulté minimale ne s'appliquent pas aux quêtes obtenues
 
 |Difficulté|Récompense|Principe|
 |---|---|---|
-|Facile|5 PI|Objectif demandant une attention particulière ou un léger compromis dans le parcours.|
-|Moyenne|10 PI|Objectif exigeant une stratégie, plusieurs décisions favorables ou une progression significative.|
-|Difficile|15 PI|Objectif exigeant, rare, risqué ou fortement dépendant de l'aléatoire.|
+|Facile|10 PI|Objectif demandant une attention particulière ou un léger compromis dans le parcours.|
+|Moyenne|20 PI|Objectif exigeant une stratégie, plusieurs décisions favorables ou une progression significative.|
+|Difficile|30 PI|Objectif exigeant, rare, risqué ou fortement dépendant de l'aléatoire.|
 
 La difficulté représente la probabilité de réussite et le coût stratégique de l'objectif, pas uniquement le nombre d'actions nécessaires.
 
