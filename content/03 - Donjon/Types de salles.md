@@ -246,3 +246,6 @@ Cette fiche définit les catégories de salles, leurs fonctions générales et l
 Les mécaniques détaillées, les événements, les conditions de réussite et les récompenses propres à chaque salle sont documentés dans des fiches individuelles situées dans le dossier `03 - Donjon/Salles/`.
 
 Les règles de génération et de connexion des salles entre les différents nœuds sont définies dans `Génération des parcours.md`.
+Les salles de combat peuvent porter un modificateur qui renforce leurs
+ennemis, visible dès la révélation de la salle : voir
+[[Modificateurs de salles]].
