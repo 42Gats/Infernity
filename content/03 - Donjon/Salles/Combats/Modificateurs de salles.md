@@ -59,19 +59,19 @@ poison, nécrotique, radiant, psychique, tonnerre, force.
 
 ### Mobilité et contrôle
 
-- **Célérité** : +3 m de déplacement et avantage aux jets d'initiative
+- **Célérité** : +10 feet de déplacement et avantage aux jets d'initiative
   pour les ennemis.
 - **Insaisissable** : les attaques d'opportunité contre les ennemis sont
   impossibles.
 - **Épines** : un attaquant au corps à corps qui touche un ennemi subit
   2/4/6 dégâts perforants.
 - **Volatile** : à leur mort, les ennemis explosent pour 5/10/15 dégâts
-  de feu dans un rayon de 3 m (jet de sauvegarde de Dextérité DD 13 pour
+  de feu dans un rayon de 10 feet (jet de sauvegarde de Dextérité DD 13 pour
   moitié).
 - **Sanguinaire** : quand un ennemi inflige des dégâts, il récupère
   2/4/6 PV.
 - **Colossal** : taille des ennemis augmentée d'une catégorie, +25 % de
-  PV et allonge +1,5 m.
+  PV et allonge +5 feet.
 
 ## 4. Arbitrage du MJ
 
