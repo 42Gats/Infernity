@@ -83,3 +83,23 @@ Le budget théorique est déterminé par l'étage et la difficulté de la rencon
 Les budgets proposés doivent être testés avec le profil de référence et comparés aux résultats réels. Ils pourront être ajustés si les combats sont trop faciles, trop punitifs ou trop dépendants de la composition des monstres.
 
 Les combats de boss sont traités séparément dans [[Équilibrage des boss]].
+
+## 6. Nombre d'ennemis aux étages 1 et 2
+
+Aux étages 1 et 2, les personnages disposent de peu d'effets de zone :
+à budget d'XP égal, une salle peuplée de nombreux ennemis faibles est
+plus dure que sa difficulté affichée (économie d'actions défavorable,
+attaques concentrées sur un personnage), et une créature seule est plus
+facile et plus aléatoire (un contrôle qui passe peut clore le combat).
+
+Règle de conception pour les compositions des étages 1 et 2 :
+
+- **Facile :** 2 à 5 ennemis.
+- **Moyen :** 3 à 5 ennemis.
+- **Difficile :** 2 à 3 ennemis, dont une ou deux élites.
+- Jamais 7 ennemis ou plus, et jamais de créature seule hors boss :
+  une élite reçoit une petite escorte plutôt qu'un budget en solo.
+
+La difficulté affichée reste la référence pour l'XP et les probabilités
+de butin : on ajuste les compositions pour qu'elle soit fiable, on ne
+reclasse pas les salles après coup.

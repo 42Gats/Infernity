@@ -3,8 +3,8 @@
 | 1     | Facile     | 3 Dryads                                                 | 600       | 675 XP       |
 | 1     | Facile     | 6 Orcs                                                   | 600       | 675 XP       |
 | 1     | Facile     | 3 Animated Armors                                        | 600       | 675 XP       |
-| 1     | Facile     | 3 Black Bears, 2 Brown Bears                             | 700       | 675 XP       |
-| 1     | Facile     | 1 Goblin Boss, 10 Goblins                                | 700       | 675 XP       |
+| 1     | Facile     | 2 Black Bears, 2 Brown Bears                             | 600 | 675 XP       |
+| 1     | Facile     | 1 Goblin Boss, 4 Goblins, 1 Bugbear                                | 600 | 675 XP       |
 | 1     | Moyen      | 3 Brown Bears, 1 Polar Bear                              | 1 050     | 1 200 XP     |
 | 1     | Moyen      | 1 Manticore, 1 Ankheg                                    | 1 150     | 1 200 XP     |
 | 1     | Moyen      | 4 Ghouls, 1 Ghast                                        | 1 250     | 1 200 XP     |
@@ -23,11 +23,11 @@
 | 2     | Moyen      | 3 Wereboars                                              | 3 300     | 3 300 XP     |
 | 2     | Moyen      | 1 Chimera, 1 Lamia                                       | 3 400     | 3 300 XP     |
 | 2     | Moyen      | 1 Wyvern, 2 Griffons                                     | 3 200     | 3 300 XP     |
-| 2     | Moyen      | 7 Gargoyles                                              | 3 150     | 3 300 XP     |
+| 2     | Moyen      | 4 Gargoyles, 2 Phase Spiders                                              | 3 200 | 3 300 XP     |
 | 2     | Moyen      | 1 Troll, 3 Ogres                                         | 3 150     | 3 300 XP     |
-| 2     | Difficile  | 1 Frost Giant                                            | 3 900     | 3 960 XP     |
-| 2     | Difficile  | 1 Spirit Naga                                            | 3 900     | 3 960 XP     |
-| 2     | Difficile  | 1 Tyrannosaurus Rex                                      | 3 900     | 3 960 XP     |
+| 2     | Difficile  | 1 Frost Giant, 2 Ice Mephits                                            | 4 100 | 3 960 XP     |
+| 2     | Difficile  | 1 Spirit Naga, 2 Specters                                            | 4 300 | 3 960 XP     |
+| 2     | Difficile  | 1 Tyrannosaurus Rex, 2 Pteranodons                                      | 4 000 | 3 960 XP     |
 | 2     | Difficile  | 2 Trolls, 1 Ogre                                         | 4 050     | 3 960 XP     |
 | 2     | Difficile  | 1 Chimera, 1 Troll                                       | 4 100     | 3 960 XP     |
 | 3     | Facile     | 1 Bulette, 3 Ankhegs                                     | 3 150     | 3 000 XP     |
