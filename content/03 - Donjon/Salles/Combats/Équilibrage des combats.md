@@ -103,3 +103,28 @@ Règle de conception pour les compositions des étages 1 et 2 :
 La difficulté affichée reste la référence pour l'XP et les probabilités
 de butin : on ajuste les compositions pour qu'elle soit fiable, on ne
 reclasse pas les salles après coup.
+
+## 7. Nombre de joueurs et renforts
+
+Le catalogue des combats est calibré pour **3 joueurs, qui est le
+minimum**. Au-delà, on ne réduit ni ne réécrit les compositions : chaque
+salle de combat reçoit des **renforts** à la génération du parcours.
+
+- **3 joueurs :** composition du catalogue telle quelle.
+- **4 joueurs :** composition + 1 renfort.
+- **5 joueurs :** composition + 2 renforts.
+
+Le renfort est défini par étage et par difficulté dans les données de la
+plateforme (`COMBAT_REINFORCEMENTS`, source unique) et vaut environ 30 %
+du budget d'XP de la salle, de sorte que le budget total suit le facteur
+× 1,3 à 4 joueurs et × 1,6 à 5 joueurs. La composition générée affiche
+directement le renfort et le total d'XP : rien n'est à adapter à la
+table.
+
+Le boss ne reçoit pas de renforts : ses points de vie sont multipliés par
+1,3 à 4 joueurs et par 1,6 à 5 joueurs.
+
+L'expérience gagnée, les probabilités de butin, les pièces infernales et
+les probabilités de modificateurs de salles ne dépendent pas du nombre de
+joueurs : la progression collective reste identique quelle que soit la
+taille du groupe.
