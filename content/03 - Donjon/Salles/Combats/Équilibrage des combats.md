@@ -128,3 +128,19 @@ L'expérience gagnée, les probabilités de butin, les pièces infernales et
 les probabilités de modificateurs de salles ne dépendent pas du nombre de
 joueurs : la progression collective reste identique quelle que soit la
 taille du groupe.
+
+## 8. Taille du catalogue et tirage sans remise
+
+Chaque case du catalogue (étage × difficulté) contient **8 compositions**.
+À la génération d'un étage, les compositions sont tirées **sans remise**
+par difficulté : les 8 compositions d'une case sont épuisées avant qu'une
+composition puisse réapparaître sur la même carte.
+
+Règles de conception des compositions, tous étages :
+
+- Budget d'XP à ±15 % de la cible du tableau de la section 4.
+- Pas de créature seule sans actions légendaires ; une élite reçoit une
+  escorte plutôt qu'un budget en solo.
+- Maximum 10 ennemis par composition, sauf thème de horde assumé.
+- Varier les mécaniques : lanceurs de sorts, volants, contrôle, types de
+  dégâts élémentaires, familles de monstres.
