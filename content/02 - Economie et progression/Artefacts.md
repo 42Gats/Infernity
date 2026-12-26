@@ -28,6 +28,14 @@ La rareté doit servir de référence pour concevoir et équilibrer les artefact
 
 Les probabilités d'apparition de chaque rareté et leur éventuelle évolution avec la progression dans le donjon seront définies dans les règles de génération du butin.
 
+## 2 bis. Emplacements et équipement
+
+Les artefacts sont en majorité des pièces d'équipement. Chaque personnage ne peut porter qu'**une pièce active par emplacement** : arme principale, arme secondaire ou bouclier, armure, casque, cape, gants, bottes, ceinture. Équiper une nouvelle pièce déséquipe l'ancienne, qui reste dans l'inventaire (pas de limite de poids) mais ne donne plus ses bonus.
+
+Exceptions cumulables : **anneaux (4 maximum)**, **amulettes (2 maximum)** et **objets à charges** (baguettes, fioles…), dont les charges consommées reviennent à chaque étage. Il n'existe pas de consommable pur dans le pool d'artefacts : une fiole de soin se remplit. Les artefacts de type **Transformation** se consomment à l'équipement mais leur effet est permanent pour la run.
+
+Une arme artefact est une vraie arme de D&D (dés de dégâts, propriétés, portée en feet, bonus d'attaque et de dégâts) ; une armure artefact précise son type et sa CA. Échelle de puissance des armes : commune +1, peu commune +2, rare +2 avec effet, épique +3 avec effet fort, légendaire +3 avec pouvoir signature. Certains artefacts légendaires sont des **artefacts à quête** (par exemple le Gant de l'Infini, dont les pierres sont réparties sur les combats suivants) ou imposent une contrainte d'utilisation (minimum d'attribut, jugement du porteur).
+
 ## 3. Obtention pendant une run
 
 Les artefacts peuvent être obtenus au cours de l'exploration du donjon, selon les récompenses prévues par les salles et le système de butin.
