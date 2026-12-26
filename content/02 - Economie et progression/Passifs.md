@@ -121,3 +121,9 @@ Toutes les raretés restent accessibles à chaque étage. Les raretés supérieu
 ## 7. Catalogue des passifs
 
 La liste complète des passifs, leurs effets précis, leurs conditions d'activation et leurs éventuelles interactions sont documentés séparément dans le [[Codex des passifs]].
+
+## Familles et grille de puissance
+
+Chaque passif appartient à une famille : **Offensif, Défensif, Soutien, Utilitaire ou Méta**. Le coffre de boss propose 3 passifs de même rareté mais de familles différentes, pour garantir un vrai choix.
+
+Les passifs s'appliquent à toute l'équipe et se cumulent avec les artefacts ; ils visent ce que les artefacts ne font pas : auras, synergies, ressources partagées, information d'équipe et règles modifiées. Grille : commun (1 pt) bonus d'équipe permanent simple ; peu commun (2 pts) bonus net ou bouton 1×/étage ; rare (3 pts) effet qui change les choix ; épique (4 pts) règle d'équipe modifiée ; légendaire (5 pts) rupture qui change la run — dont le **Code de triche**, qui demande à l'équipe d'exécuter une série d'actions précise sans intercalation pour obtenir un cheat aléatoire.
