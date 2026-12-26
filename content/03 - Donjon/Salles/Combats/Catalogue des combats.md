@@ -13,7 +13,7 @@
 | 1 | Moyen | 4 Ghouls, 1 Ghast | 1 250 | 1 200 XP |
 | 1 | Moyen | 1 Minotaur, 2 Harpies | 1 100 | 1 200 XP |
 | 1 | Moyen | 1 Hobgoblin Captain, 3 Hobgoblins, 1 Bugbear | 1 200 | 1 200 XP |
-| 1 | Moyen | 1 Green Hag, 2 Quicklings | 1 100 | 1 200 XP |
+| 1 | Moyen | 1 Green Hag, 2 Scarecrows | 1 100 | 1 200 XP |
 | 1 | Moyen | 1 Wight, 2 Ghouls | 1 100 | 1 200 XP |
 | 1 | Moyen | 1 Hell Hound, 1 Cult Fanatic, 2 Cultists | 1 200 | 1 200 XP |
 | 1 | Difficile | 2 Displacer Beasts | 1 400 | 1 440 XP |
@@ -167,14 +167,14 @@
 | 7 | Difficile | 1 Adult Black Dragon, 1 Young Black Dragon | 14 400 | 16 920 XP |
 | 7 | Difficile | 1 Death Slaad, 1 Green Slaad | 16 900 | 16 920 XP |
 | 7 | Difficile | 1 Marilith, 1 Barlgura | 16 800 | 16 920 XP |
-| 7 | Difficile | 1 Nightwalker, 1 Devourer | 16 900 | 16 920 XP |
+| 7 | Difficile | 2 Horned Devils, 1 Barbed Devil | 16 200 | 16 920 XP |
 | 8 | Facile | 1 Adult Brass Dragon, 2 Mummies | 11 400 | 12 600 XP |
 | 8 | Facile | 1 Ice Devil, 4 Lemures | 11 600 | 12 600 XP |
 | 8 | Facile | 2 Fire Giants, 3 Hell Hounds | 12 100 | 12 600 XP |
 | 8 | Facile | 2 Bone Devils, 2 Barbed Devils | 13 600 | 12 600 XP |
 | 8 | Facile | 2 Remorhazes | 14 400 | 12 600 XP |
 | 8 | Facile | 1 Adult Brass Dragon, 1 Young Brass Dragon | 12 300 | 12 600 XP |
-| 8 | Facile | 1 Skull Lord, 1 Wraith | 11 800 | 12 600 XP |
+| 8 | Facile | 1 Vampire, 1 Vampire Spawn | 11 800 | 12 600 XP |
 | 8 | Facile | 1 Vampire, 1 Specter | 13 200 | 12 600 XP |
 | 8 | Moyen | 1 Adult Bronze Dragon, 2 Merrows | 13 900 | 16 200 XP |
 | 8 | Moyen | 1 Adult Copper Dragon, 2 Invisible Stalkers | 16 100 | 16 200 XP |
@@ -198,7 +198,7 @@
 | 9 | Facile | 1 Iron Golem, 4 Magmins | 15 400 | 16 200 XP |
 | 9 | Facile | 4 Hezrous | 15 600 | 16 200 XP |
 | 9 | Facile | 1 Adult Silver Dragon | 15 000 | 16 200 XP |
-| 9 | Facile | 1 Nightwalker, 1 Allip, 1 Bodak | 17 100 | 16 200 XP |
+| 9 | Facile | 1 Adult Copper Dragon, 1 Young Copper Dragon | 15 400 | 16 200 XP |
 | 9 | Facile | 1 Vampire, 1 Wraith, 1 Vampire Spawn | 16 600 | 16 200 XP |
 | 9 | Moyen | 1 Adult Gold Dragon, 1 Young Gold Dragon | 23 900 | 23 400 XP |
 | 9 | Moyen | 1 Adult White Dragon, 1 Remorhaz, 1 Frost Giant | 21 100 | 23 400 XP |
