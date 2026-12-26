@@ -18,7 +18,7 @@ Lorsqu'un défi exige un sacrifice, celui-ci prend l'une des formes suivantes :
 3. **Pièces Infernales (PI) :** Donner des PI en guise de pari, de tribut ou d'offrande aux mécanismes du donjon.
 
 ### 2.3 Devenir du Sacrifice après Résolution (Succès vs Échec)
-- **Remboursement ou Intérêt en cas de Succès :** Certains sacrifices (notamment les tributs en Pièces Infernales ou certains artefacts) peuvent être **rendus, doublés ou remboursés avec intérêt** si les joueurs réussissent la salle.
+- **Remboursement ou Intérêt en cas de Succès :** Certains sacrifices (notamment les tributs en Pièces Infernales ou certains artefacts) peuvent être **rendus ou remboursés avec intérêt (plafond +50 % pour les PI)** si les joueurs réussissent la salle.
 - **Perte Définitive en cas de Succès :** D'autres sacrifices sont **perdus à jamais** même en cas de réussite (ex: destruction d'un artefact, sacrifice de PV maximums, ou mise d'un personnage gravement blessé).
 - **Perte Totale en cas d'Échec :** En cas d'échec, le sacrifice est **toujours perdu**, aucun gain n'est octroyé, et des conséquences/dégâts supplémentaires chiffrés s'appliquent immédiatement.
 
@@ -28,11 +28,11 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 ### 2.5 Équilibrage des Récompenses et des Risques
 - **Proportionnalité Stricte :** Les récompenses (XP, Pièces Infernales, Artefacts) sont strictement proportionnelles au risque encouru et à l'étage. **Il est strictement interdit d'offrir un artefact légendaire ou rare pour un sacrifice dérisoire.** Pour un objet rare ou légendaire, le sacrifice et le risque doivent être massifs (ex: sacrifier un artefact rare ou mettre un personnage gravement blessé en jeu).
 - **Expérience (XP) :** Alignée sur la progression du jeu (généralement 1 à 3 XP pour les défis).
-- **Pièces Infernales (PI) :** Rarement offertes par les défis, ou restituées/multipliées en cas de succès.
+- **Pièces Infernales (PI) :** Rarement offertes par les défis. Un tribut ou un pari en PI rapporte au maximum **+50 % de la mise** en cas de succès (arrondi à l'inférieur) : les PI étant la monnaie permanente du hub, un gain supérieur créerait une source de PI farmable contournant l'économie de fin de run.
 
 ---
 
-## 3. Catalogue Détaillé des Défis (35 Défis)
+## 3. Catalogue Détaillé des Défis (50 Défis)
 
 ### Défi 1 : Le Pont des Cendres et de la Rouille
 * **Étage recommandé :** 1 à 3
@@ -70,8 +70,8 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Résolution de l'épreuve :**
   - **Voie des compétences :** Test de Charisme (Persuasion) ou de Sagesse (Intuition) DD 15.
   - **Voie de la magie :** Utilisation d'un sort de *Détection des pensées*.
-* **Devenir du sacrifice :** **Remboursé avec intérêt** (les 4 PI sont restituées augmentées de 4 PI supplémentaires, soit un total de 8 PI récupérées) en cas de **Succès**. **Perdu à jamais** en cas d'échec.
-* **Récompense en cas de Succès :** 2 XP, restitution de 8 PI au total, et une bénédiction conférant +1 à la Classe d'Armure pour l'étage.
+* **Devenir du sacrifice :** **Remboursé avec intérêt** (les 4 PI sont restituées augmentées de 2 PI supplémentaires, soit un total de 6 PI récupérées) en cas de **Succès**. **Perdu à jamais** en cas d'échec.
+* **Récompense en cas de Succès :** 2 XP, restitution de 6 PI au total, et une bénédiction conférant +1 à la Classe d'Armure pour l'étage.
 * **Conséquences en cas d'Échec :** Les 4 PI du tribut sont perdues, et le groupe subit un malus de `-2` aux tests de Charisme pour le reste de l'étage.
 
 ---
@@ -96,7 +96,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Sacrifice requis :** Un personnage volontaire doit être placé dans l'état de **gravement blessé** (ou sacrifier immédiatement `10` points de vie actuels et `5` points de vie maximums permanents).
 * **Description :** Un bassin de marbre noir rempli d'un liquide incandescent murmure des promesses de puissance colossale en échange d'une offrande de sang vitale.
 * **Résolution de l'épreuve :**
-  - **Voie des compétences :** Test d'Intelligence (Religion) ou de Sagesse (Sagesse) DD 18.
+  - **Voie des compétences :** Test d'Intelligence (Religion) ou de Sagesse (Intuition) DD 18.
   - **Voie de la magie :** Utilisation d'un rituel d'*Abjuration* avancée.
 * **Devenir du sacrifice :** **Perdu à jamais** (le personnage reste gravement blessé / les PV max sont perdus).
 * **Récompense en cas de Succès :** 3 XP et un **Artefact de rareté rare**.
@@ -106,14 +106,14 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 
 ### Défi 6 : La Porte des Âmes et des Deniers
 * **Étage recommandé :** 4 à 8
-* **Type de Défi :** Avec sacrifice en Pièces Infernales (Pari doublé)
+* **Type de Défi :** Avec sacrifice en Pièces Infernales (Pari avec intérêt)
 * **Sacrifice requis :** Le groupe engage un pari de `5` Pièces Infernales dans la vasque de la porte.
 * **Description :** Une grande porte de pierre hermétique recouverte d'inscriptions cryptées des premiers âges.
 * **Résolution de l'épreuve :**
   - **Voie des compétences :** Test d'Intelligence (Investigation) ou d'Intelligence (Histoire) DD 16.
   - **Voie de la magie :** Utilisation d'un rituel de *Parler avec les morts*.
-* **Devenir du sacrifice :** **Remboursé et doublé** (les 5 PI misées rapportent 10 PI) en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 3 XP, 10 PI (mise initiale x2), et un Artefact de rareté peu commune.
+* **Devenir du sacrifice :** **Remboursé avec intérêt de 50 %** (les 5 PI misées rapportent 7 PI) en cas de **Succès**. **Perdu** en cas d'échec.
+* **Récompense en cas de Succès :** 3 XP, 7 PI (mise initiale + 50 %, arrondi à l'inférieur), et un Artefact de rareté peu commune.
 * **Conséquences en cas d'Échec :** Les 5 PI sont perdues et le groupe subit un désavantage à son prochain test d'initiative en combat.
 
 ---
@@ -139,7 +139,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Description :** Un puits sans fond projette des reflets trompeurs et des voix fantomatiques imitant des alliés en détresse.
 * **Résolution de l'épreuve :**
   - **Voie des compétences :** Test de Sagesse (Intuition) ou d'Intelligence (Investigation) DD 13.
-  - **Voie de la magie :** Utilisation d'un sort de *Vision véidique*.
+  - **Voie de la magie :** Utilisation d'un sort de *Vision véritable*.
 * **Devenir du sacrifice :** **Perdu à jamais** dans les abîmes du puits.
 * **Récompense en cas de Succès :** 2 XP et un parchemin de boule de feu.
 * **Conséquences en cas d'Échec :** L'objet jeté est détruit, et le groupe subit `1d8` dégâts psychiques.
@@ -169,7 +169,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Dextérité (Acrobaties) ou de Force (Athlétisme) DD 16.
   - **Voie de la magie :** Utilisation d'un sort de *Ralentissement*.
 * **Devenir du sacrifice :** **Perdu à jamais** pour la durée de la run.
-* **Récompense en cas de Succès :** 3 XP et une greater potion de soin chacun.
+* **Récompense en cas de Succès :** 3 XP et une potion de soin supérieure chacun.
 * **Conséquences en cas d'Échec :** Le sacrifice de PV max est acté, et le personnage subit `2d8` dégâts tranchants.
 
 ---
@@ -212,7 +212,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie de la magie :** Utilisation d'un sort de *Création de flamme*.
 * **Devenir du sacrifice :** **Remboursé** (2 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
 * **Récompense en cas de Succès :** 1 XP, restitution des 2 PI, et une potion de soin chacun.
-* **Conséquences en cas d'Échec :** Les PI sont perdues et le groupe subit `1d6` dégâts de froid avec une réduction de mouvement de 3 mètres pour le prochain combat.
+* **Conséquences en cas d'Échec :** Les PI sont perdues et le groupe subit `1d6` dégâts de froid avec une réduction de mouvement de 10 feet pour le prochain combat.
 
 ---
 
@@ -225,7 +225,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test d'Intelligence (Investigation) ou de Dextérité (Savoir-faire) DD 16.
   - **Voie de la magie :** Utilisation d'un sort de *Rayon ardent*.
 * **Devenir du sacrifice :** **Détruit et perdu à jamais**.
-* **Récompense en cas de Succès :** 3 XP et une greater potion de soin chacun.
+* **Récompense en cas de Succès :** 3 XP et une potion de soin supérieure chacun.
 * **Conséquences en cas d'Échec :** L'objet est détruit et le personnage réalisant le test subit `2d6` dégâts radiants.
 
 ---
@@ -252,8 +252,8 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Résolution de l'épreuve :**
   - **Voie des compétences :** Test de Sagesse (Intuition) ou d'Intelligence (Investigation) DD 19.
   - **Voie de la magie :** Utilisation d'un sort de *Calme émotionnel* ou de *Dissipation de l'illusion*.
-* **Devenir du sacrifice :** Les 6 PI sont **remboursées et doublées (12 PI)** en cas de succès, mais le sacrifice de PV max reste **perdu à jamais**.
-* **Récompense en cas de Succès :** 3 XP, restitution de 12 PI, et un **Artefact de rareté légendaire**.
+* **Devenir du sacrifice :** Les 6 PI sont **remboursées avec intérêt de 50 % (9 PI)** en cas de succès, mais le sacrifice de PV max reste **perdu à jamais**.
+* **Récompense en cas de Succès :** 3 XP, restitution de 9 PI, et un **Artefact de rareté légendaire**.
 * **Conséquences en cas d'Échec :** Le sacrifice de PV max et les PI sont perdus, et chaque personnage subit `3d6` dégâts psychiques.
 
 ---
@@ -294,8 +294,8 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Résolution de l'épreuve :**
   - **Voie des compétences :** Test de Charisme (Persuasion) ou de Sagesse (Intuition) DD 14.
   - **Voie de la magie :** Utilisation d'un sort de *Zone de vérité*.
-* **Devenir du sacrifice :** **Remboursé en double** (chaque PI versée est rendue x2 en cas de succès). **Perdu à jamais** en cas d'échec.
-* **Récompense en cas de Succès :** 2 XP, remboursement doublé des PI, et un artefact commun.
+* **Devenir du sacrifice :** **Remboursé avec intérêt de 50 %** (chaque PI versée rapporte 50 % d'intérêt en cas de succès, arrondi à l'inférieur). **Perdu à jamais** en cas d'échec.
+* **Récompense en cas de Succès :** 2 XP, remboursement des PI avec intérêt de 50 %, et un artefact commun.
 * **Conséquences en cas d'Échec :** Les PI sont perdues et les personnages subissent un désavantage à leurs tests de Charisme pour le reste de l'étage.
 
 ---
@@ -320,10 +320,10 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Sacrifice requis :** Le groupe doit sacrifier une potion de soin majeure ou un parchemin de sort de niveau 2 (objet consumé par les flammes mémorielles).
 * **Description :** Un autel de marbre gris exhale une brume argentée qui ravive les regrets tout en dissimulant un coffre scellé.
 * **Résolution de l'épreuve :**
-  - **Voie des compétences :** Test d'Intelligence (Histoire) ou de Sagesse (Sagesse) DD 15.
+  - **Voie des compétences :** Test d'Intelligence (Histoire) ou de Sagesse (Intuition) DD 15.
   - **Voie de la magie :** Utilisation d'un sort de *Protection contre le mal et le bien*.
 * **Devenir du sacrifice :** **Détruit et perdu à jamais**.
-* **Récompense en cas de Succès :** 2 XP et une greater potion de soin chacun.
+* **Récompense en cas de Succès :** 2 XP et une potion de soin supérieure chacun.
 * **Conséquences en cas d'Échec :** L'objet est consumé sans effet, et le groupe subit `2d6` dégâts psychiques dus aux remords amplifiés.
 
 ---
@@ -365,12 +365,12 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Sagesse (Intuition) ou d'Intelligence (Investigation) DD 18.
   - **Voie de la magie :** Utilisation d'un sort de *Vision véritable*.
 * **Devenir du sacrifice :** **Remboursé avec intérêt de 50%** (les 8 PI sont restituées augmentées de 4 PI, soit 12 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 3 XP, 12 PI récupérées, et une greater potion de soin.
+* **Récompense en cas de Succès :** 3 XP, 12 PI récupérées, et une potion de soin supérieure.
 * **Conséquences en cas d'Échec :** Les 8 PI sont englouties à jamais, et le groupe subit `3d6` dégâts de chute amortis de justesse.
 
 ---
 
-### Défi 25 : La SdV des Miroirs Brisés
+### Défi 25 : La Salle des Miroirs Brisés
 * **Étage recommandé :** 6 à 9
 * **Type de Défi :** Sans sacrifice (Test de réflexes et d'illusion)
 * **Sacrifice requis :** Aucun.
@@ -440,7 +440,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 
 ---
 
-### Défi 30 : La SdV des Chaînes Inoxydables
+### Défi 30 : La Salle des Chaînes Inoxydables
 * **Étage recommandé :** 4 à 7
 * **Type de Défi :** Avec sacrifice Vital (Perte de PV actuels)
 * **Sacrifice requis :** Un personnage accepte de sacrifier `6` points de vie actuels pour lubrifier les mécanismes rouillés avec son sang vital.
@@ -456,14 +456,14 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 
 ### Défi 31 : L'Autel des Lamentations Célestes
 * **Étage recommandé :** 5 à 8
-* **Type de Défi :** Avec sacrifice en Pièces Infernales (Tribut doublé remboursable)
+* **Type de Défi :** Avec sacrifice en Pièces Infernales (Tribut remboursable avec intérêt)
 * **Sacrifice requis :** Le groupe dépose `5` Pièces Infernales sur l'autel de marbre pleureur.
 * **Description :** Un autel sculpté en forme d'ange déchu pleure des larmes de sel caustique tout en gardant un reliquaire sacré.
 * **Résolution de l'épreuve :**
   - **Voie des compétences :** Test de Sagesse (Intuition) ou de Charisme (Persuasion) DD 17.
   - **Voie de la magie :** Utilisation d'un sort de *Protection contre le mal*.
-* **Devenir du sacrifice :** **Remboursé et doublé (10 PI récupérées)** en cas de **Succès**. **Perdu** en cas d'échec.
-* **Récompense en cas de Succès :** 3 XP, 10 PI restituées, et une Greater potion de soin chacun.
+* **Devenir du sacrifice :** **Remboursé avec intérêt de 50 % (7 PI récupérées)** en cas de **Succès**. **Perdu** en cas d'échec.
+* **Récompense en cas de Succès :** 3 XP, 7 PI restituées, et une Potion de soin supérieure chacun.
 * **Conséquences en cas d'Échec :** Les 5 PI sont perdues et le groupe subit `2d6` dégâts acides.
 
 ---
@@ -477,7 +477,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
   - **Voie des compétences :** Test de Constitution (Vigueur) ou d'Intelligence (Arcanes) DD 18.
   - **Voie de la magie :** Utilisation d'un sort de *Création d'eau* ou de *Protection contre les éléments*.
 * **Devenir du sacrifice :** N/A.
-* **Récompense en cas de Succès :** 3 XP et une greater potion de soin chacun.
+* **Récompense en cas de Succès :** 3 XP et une potion de soin supérieure chacun.
 * **Conséquences en cas d'Échec :** Le groupe subit `2d8` dégâts de feu et de force combinés.
 
 ---
@@ -488,7 +488,7 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 * **Sacrifice requis :** Un personnage doit accepter une réduction permanente de `5` points de vie maximums pour la run.
 * **Description :** Deux statues géantes de gorgones pétrifiées gardent un portail ouvrant sur un trésor de niveau supérieur.
 * **Résolution de l'épreuve :**
-  - **Voie des compétences :** Test de Sagesse (Sagesse/Intuition) DD 19 couplé à un test d'Acrobaties DD 17.
+  - **Voie des compétences :** Test de Sagesse (Intuition) DD 19 couplé à un test d'Acrobaties DD 17.
   - **Voie de la magie :** Utilisation d'un sort de *Délivrance de la pétrification* ou d'un rituel d'abjuration de niveau 4.
 * **Devenir du sacrifice :** **Perdu à jamais** pour toute la durée de la run.
 * **Récompense en cas de Succès :** 3 XP et un **Artefact de rareté légendaire**.
@@ -524,9 +524,219 @@ Tous les risques, dégâts d'échec ou malus indiquent des valeurs chiffrées pr
 
 ---
 
+### Défi 36 : Le Marchand aux Trois Visages
+* **Étage recommandé :** 1 à 3
+* **Type de Défi :** Sans sacrifice (Test de ruse face à un démon mineur)
+* **Sacrifice requis :** Aucun.
+* **Description :** Un démon replet aux trois visages interchangeables tient un étal de fioles fumantes et propose un marché « honnête » : deviner sous quel gobelet se cache la clé de son coffre, en échange d'un souvenir qu'il refuse de préciser.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Charisme (Tromperie) ou de Sagesse (Intuition) DD 12 pour déjouer ses tours de passe-passe et le piéger à son propre jeu.
+  - **Voie de la magie :** Utilisation d'un sort de *Détection de la magie* ou de *Main du mage*.
+* **Devenir du sacrifice :** N/A (Aucun sacrifice).
+* **Récompense en cas de Succès :** 1 XP et une potion de soin chacun, le démon tenant parole en grinçant des dents.
+* **Conséquences en cas d'Échec :** Le démon réclame son dû : chaque personnage perd un souvenir anodin et subit `1d4` dégâts psychiques, hanté par l'impression d'avoir oublié quelque chose d'important.
+
+---
+
+### Défi 37 : La Procession des Pénitents Aveugles
+* **Étage recommandé :** 1 à 3
+* **Type de Défi :** Sans sacrifice (Test de groupe)
+* **Sacrifice requis :** Aucun.
+* **Description :** Une procession de silhouettes encapuchonnées traverse la salle en file indienne, psalmodiant d'une voix monotone. Un reliquaire repose de l'autre côté, mais le moindre bruit attirera leur attention.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de groupe de Dextérité (Discrétion) DD 11 : la majorité des personnages doit réussir pour traverser sans être repérés.
+  - **Voie de la magie :** Utilisation d'un sort de *Passage sans traces* ou de *Silence*.
+* **Devenir du sacrifice :** N/A (Aucun sacrifice).
+* **Récompense en cas de Succès :** 1 XP et 2 Pièces Infernales trouvées dans le reliquaire.
+* **Conséquences en cas d'Échec :** Les pénitents se figent et tournent leurs visages absents vers le groupe : chaque personnage subit `1d6` dégâts psychiques et un désavantage à son prochain test de Sagesse.
+
+---
+
+### Défi 38 : La Serrure des Mille Dents
+* **Étage recommandé :** 1 à 4
+* **Type de Défi :** Avec sacrifice en Pièces Infernales (Gage remboursable avec intérêt)
+* **Sacrifice requis :** Le groupe doit glisser `2` Pièces Infernales dans la gueule de la serrure, qui les garde en gage pendant la tentative.
+* **Description :** Une porte de bronze est verrouillée par une serrure vivante hérissée de dents d'ivoire qui claquent au rythme d'un cœur invisible.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Dextérité (Escamotage) ou d'Intelligence (Investigation) DD 13 pour crocheter le mécanisme sans réveiller la mâchoire.
+  - **Voie de la magie :** Utilisation d'un sort de *Déverrouillage* ou de *Graisse*.
+* **Devenir du sacrifice :** **Remboursé avec intérêt** (les 2 PI sont restituées augmentées de 1 PI, soit 3 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
+* **Récompense en cas de Succès :** 1 XP, restitution de 3 PI au total, et un artefact commun.
+* **Conséquences en cas d'Échec :** Les 2 PI sont avalées et la mâchoire se referme sur la main du crocheteur, qui subit `1d8` dégâts perforants.
+
+---
+
+### Défi 39 : Le Chien des Braises Endormi
+* **Étage recommandé :** 1 à 3
+* **Type de Défi :** Avec sacrifice Vital (PV actuels)
+* **Sacrifice requis :** Un personnage doit offrir `4` points de vie actuels, versés en gouttes de sang dans la gamelle de pierre, pour apaiser la bête.
+* **Description :** Un molosse colossal au pelage de braises dort enroulé autour d'un coffre, une oreille dressée vers les intrus. Son souffle soulève des volutes de cendre à chaque expiration.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Sagesse (Dressage) ou de Charisme (Persuasion) DD 12 pour le calmer et le convaincre de s'écarter.
+  - **Voie de la magie :** Utilisation d'un sort de *Sommeil* ou d'*Apaisement des émotions*.
+* **Devenir du sacrifice :** **Perdu à jamais** (le sang versé est lapé, même en cas de succès).
+* **Récompense en cas de Succès :** 1 XP et une potion de soin chacun ; le chien remue la queue avant de se rendormir.
+* **Conséquences en cas d'Échec :** La bête se réveille en sursaut et souffle un cône de flammes de 15 feet : chaque personnage dans le cône subit `1d8` dégâts de feu.
+
+---
+
+### Défi 40 : Le Jardin des Cendres Fertiles
+* **Étage recommandé :** 1 à 4
+* **Type de Défi :** Sans sacrifice (Test de connaissance et choix moral)
+* **Sacrifice requis :** Aucun.
+* **Description :** Un jardin improbable fleurit dans la cendre : des arbres noirs portent des fruits lumineux, et au pied de chacun, une silhouette translucide murmure un prénom que personne ne reconnaît — mais qui semble étrangement familier.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test d'Intelligence (Nature) ou de Sagesse (Survie) DD 13 pour identifier les fruits comestibles parmi les fruits empoisonnés.
+  - **Voie de la magie :** Utilisation d'un sort de *Détection du poison et des maladies* ou de *Purification de la nourriture et de l'eau*.
+* **Devenir du sacrifice :** N/A (Aucun sacrifice).
+* **Récompense en cas de Succès :** 1 XP et un choix moral : soit récolter les fruits, qui rendent `2d4` points de vie à chaque personnage, soit les laisser aux silhouettes, qui offrent en remerciement un artefact commun.
+* **Conséquences en cas d'Échec :** Les fruits cueillis sont vénéneux : chaque personnage qui en mange subit `1d6` dégâts de poison et est empoisonné jusqu'à la fin du prochain combat.
+
+---
+
+### Défi 41 : Le Théâtre des Âmes Captives
+* **Étage recommandé :** 2 à 5
+* **Type de Défi :** Avec sacrifice d'Artefact/Équipement mineur
+* **Sacrifice requis :** Le groupe doit offrir un objet personnel chargé de souvenirs (instrument, bijou, arme de prédilection non magique ou objet magique mineur), qui sera consumé par la représentation.
+* **Description :** Une scène de théâtre délabrée s'illumine d'elle-même. Un public de spectres attend, immobile, qu'on joue pour lui la pièce de sa propre vie — dont personne ne connaît le texte.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Charisme (Représentation) ou de Charisme (Tromperie) DD 14 pour improviser une pièce qui émeuve les spectres.
+  - **Voie de la magie :** Utilisation d'un sort d'*Image silencieuse* ou de *Thaumaturgie* pour enrichir la mise en scène.
+* **Devenir du sacrifice :** **Consumé et perdu à jamais**, même en cas de réussite ; l'objet devient un accessoire de la pièce éternelle.
+* **Récompense en cas de Succès :** 2 XP et un artefact peu commun, jeté sur la scène par un spectre en larmes.
+* **Conséquences en cas d'Échec :** Le public hue la troupe : chaque personnage subit `1d8` dégâts psychiques et un désavantage à ses tests de Charisme pour le reste de l'étage.
+
+---
+
+### Défi 42 : La Bombe des Alchimistes Damnés
+* **Étage recommandé :** 3 à 6
+* **Type de Défi :** Sans sacrifice (Épreuve en temps limité)
+* **Sacrifice requis :** Aucun.
+* **Description :** Un engin alchimique instable trône au centre de la salle, ses fioles bouillonnantes reliées par un réseau de tubes. Un sablier de sable noir s'écoule inexorablement : il reste 3 rounds avant l'explosion.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Trois tests réussis en 3 rounds maximum, parmi Dextérité (Escamotage), Intelligence (Arcanes) ou Intelligence (Investigation) DD 15, chaque personnage pouvant tenter un test par round.
+  - **Voie de la magie :** Utilisation d'un sort de *Gel* ou de *Dissipation de la magie* compte pour deux tests réussis.
+* **Devenir du sacrifice :** N/A (Aucun sacrifice).
+* **Récompense en cas de Succès :** 2 XP et une potion de soin supérieure chacun, récupérées dans le casier de l'engin désamorcé.
+* **Conséquences en cas d'Échec :** L'engin explose : chaque personnage subit `2d6` dégâts de feu et `1d6` dégâts d'acide.
+
+---
+
+### Défi 43 : Le Passeur des Regrets
+* **Étage recommandé :** 2 à 5
+* **Type de Défi :** Avec sacrifice Vital (PV maximums) et choix moral
+* **Sacrifice requis :** Un personnage doit confier au passeur un regret sincère, matérialisé par une réduction de `2` points de vie maximums pour la durée de la run.
+* **Description :** Une barque noire attend sur une rivière de brume. Le passeur, silhouette voilée, exige un regret en guise de péage — et semble connaître des détails de la vie des personnages qu'ils ne lui ont jamais racontés.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Charisme (Intimidation) ou de Sagesse (Intuition) DD 14 pour négocier la traversée sans livrer davantage que le péage convenu.
+  - **Voie de la magie :** Utilisation d'un sort de *Marche sur l'eau* ou de *Vol* pour traverser sans la barque.
+* **Devenir du sacrifice :** **Perdu à jamais** pour la durée de la run, même en cas de succès ; le passeur garde le regret.
+* **Récompense en cas de Succès :** 2 XP et un choix moral : soit un artefact peu commun repêché dans la brume, soit la restitution immédiate des `2` points de vie maximums sacrifiés, le passeur rendant le regret « par erreur ».
+* **Conséquences en cas d'Échec :** Le passeur exige un second regret : un autre personnage perd `2` points de vie maximums pour la run, et le groupe traverse dans un froid qui inflige `1d8` dégâts nécrotiques à chacun.
+
+---
+
+### Défi 44 : Le Bal Masqué des Damnés
+* **Étage recommandé :** 6 à 9
+* **Type de Défi :** Avec sacrifice en Pièces Infernales (Test de groupe, gage remboursable avec intérêt)
+* **Sacrifice requis :** Le groupe doit déposer `6` Pièces Infernales en gage à l'entrée du bal, en guise de caution de bonne conduite.
+* **Description :** Une salle de bal somptueuse où des centaines de damnés masqués dansent sans musique, en silence. Un trésor repose sur l'estrade de l'orchestre, mais les danseurs repèrent immédiatement ceux qui ne portent pas le masque de leur propre visage.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de groupe de Charisme (Tromperie) ou de Charisme (Représentation) DD 17 : la majorité des personnages doit réussir pour se fondre dans la danse jusqu'à l'estrade.
+  - **Voie de la magie :** Utilisation d'un sort de *Déguisement* ou d'*Invisibilité* sur l'ensemble du groupe.
+* **Devenir du sacrifice :** **Remboursé avec intérêt** (les 6 PI sont restituées augmentées de 3 PI, soit 9 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec.
+* **Récompense en cas de Succès :** 3 XP, restitution de 9 PI au total, et un artefact peu commun.
+* **Conséquences en cas d'Échec :** La danse s'arrête net et tous les masques se tournent vers le groupe : les 6 PI sont perdues et chaque personnage subit `2d8` dégâts psychiques.
+
+---
+
+### Défi 45 : L'Escalier des Mille Marches Brûlantes
+* **Étage recommandé :** 7 à 10
+* **Type de Défi :** Avec sacrifice Vital (PV actuels, épreuve en temps limité)
+* **Sacrifice requis :** Un personnage doit verser `8` points de vie actuels sur la première marche pour que l'escalier accepte de se déployer.
+* **Description :** Un escalier monumental de pierre chauffée à blanc monte vers un reliquaire, mais il se rétracte marche par marche : le groupe dispose de 2 rounds pour atteindre le sommet avant qu'il ne s'effondre dans la lave.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Force (Athlétisme) ou de Dextérité (Acrobaties) DD 18 pour chaque personnage qui gravit l'escalier ; au moins la moitié du groupe doit atteindre le sommet dans les 2 rounds.
+  - **Voie de la magie :** Utilisation d'un sort de *Vol* ou de *Porte dimensionnelle* pour atteindre directement le reliquaire.
+* **Devenir du sacrifice :** **Perdu à jamais**, même en cas de succès.
+* **Récompense en cas de Succès :** 3 XP et un artefact rare.
+* **Conséquences en cas d'Échec :** L'escalier s'effondre : chaque personnage encore dessus subit `3d6` dégâts de feu en chutant, et le reliquaire est englouti.
+
+---
+
+### Défi 46 : La Forêt des Pendus Chantants
+* **Étage recommandé :** 6 à 9
+* **Type de Défi :** Avec sacrifice d'Artefact
+* **Sacrifice requis :** Le groupe doit suspendre un artefact peu commun à la branche la plus basse, en offrande aux pendus, qui le garderont.
+* **Description :** Une forêt d'arbres noirs aux branches chargées de silhouettes pendues qui chantent doucement, chacune une strophe différente de la même complainte. Le sentier disparaît dès qu'on cesse d'écouter.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test d'Intelligence (Nature) ou de Sagesse (Survie) DD 17 pour suivre la complainte jusqu'à la clairière centrale sans s'égarer.
+  - **Voie de la magie :** Utilisation d'un sort de *Localisation d'objet* ou de *Communication avec les plantes*.
+* **Devenir du sacrifice :** **Perdu à jamais**, même en cas de succès ; l'artefact oscille désormais parmi les pendus.
+* **Récompense en cas de Succès :** 3 XP et un artefact rare, déposé au pied de l'arbre le plus ancien.
+* **Conséquences en cas d'Échec :** Le groupe s'égare entre les arbres : chaque personnage subit `2d8` dégâts psychiques et un niveau d'épuisement, et l'offrande est perdue.
+
+---
+
+### Défi 47 : Le Chœur des Anges Déchus
+* **Étage recommandé :** 8 à 10
+* **Type de Défi :** Avec sacrifice suprême d'Artefact
+* **Sacrifice requis :** Le groupe doit détruire définitivement un **artefact de rareté rare** sur le lutrin de marbre noir, dont les éclats serviront de diapason au chœur.
+* **Description :** Une cathédrale inversée, voûtes vers le bas, où un chœur de silhouettes ailées et aveugles chante un hymne d'une beauté insoutenable. Une seule fausse note, et l'hymne devient un hurlement.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Charisme (Représentation) DD 19 couplé à un test d'Intelligence (Religion) DD 17 pour rejoindre le chœur sans rompre l'harmonie.
+  - **Voie de la magie :** Utilisation combinée de sorts de niveau 5 ou supérieur (*Silence* et *Dissipation du mal et du bien*).
+* **Devenir du sacrifice :** L'artefact sacrifié est **totalement détruit et perdu à jamais**, sans aucun remboursement possible, même en cas de succès.
+* **Récompense en cas de Succès :** 3 XP et un **artefact de rareté légendaire**, déposé aux pieds du groupe par la soliste du chœur.
+* **Conséquences en cas d'Échec :** L'hymne se brise en un hurlement assourdissant : chaque personnage subit `4d6` dégâts de tonnerre et est assourdi jusqu'à la fin du prochain combat.
+
+---
+
+### Défi 48 : La Veillée des Noms Effacés
+* **Étage recommandé :** 8 à 10
+* **Type de Défi :** Avec sacrifice Vital lourd (PV maximums, test de groupe)
+* **Sacrifice requis :** Un personnage doit accepter une réduction permanente de `5` points de vie maximums pour la run, en échange du droit de veiller parmi les noms.
+* **Description :** Un mur immense est couvert de noms gravés, qui s'effacent lentement sous les yeux du groupe. Certains noms, fugitivement, ressemblent à ceux de proches — ou aux leurs. Une stèle centrale promet un trésor à qui veillera jusqu'au bout sans détourner le regard.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de groupe de Sagesse (Intuition) ou de Constitution (Vigueur) DD 19 : la majorité des personnages doit réussir pour soutenir la veillée sans céder à l'appel des noms.
+  - **Voie de la magie :** Utilisation d'un sort de *Calme émotionnel* ou de *Protection contre le mal et le bien* sur l'ensemble du groupe.
+* **Devenir du sacrifice :** **Perdu à jamais** pour toute la durée de la run, même en cas de succès.
+* **Récompense en cas de Succès :** 3 XP, un artefact rare et une potion de soin supérieure chacun.
+* **Conséquences en cas d'Échec :** Les noms effacés emportent un fragment de chaque personnage : le sacrifice est acté et chacun subit `3d8` dégâts psychiques et un désavantage aux tests de Sagesse pour le reste de l'étage.
+
+---
+
+### Défi 49 : La Banque des Âmes Insolvables
+* **Étage recommandé :** 8 à 10
+* **Type de Défi :** Avec sacrifice en Pièces Infernales (Pari à haut risque)
+* **Sacrifice requis :** Le groupe doit engager `10` Pièces Infernales au guichet de la banque, en garantie d'un prêt que le démon banquier se réserve le droit de refuser.
+* **Description :** Un comptoir de marbre et de laiton, des registres à perte de vue, et un démon banquier en costume impeccable qui connaît le solde exact des dettes de chacun — y compris celles contractées de leur vivant, dont ils ne se souviennent pas.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Charisme (Intimidation) ou de Charisme (Tromperie) DD 20 pour renégocier le contrat et faire plier le banquier sur ses propres clauses.
+  - **Voie de la magie :** Utilisation d'un sort de *Suggestion* ou de *Modification de mémoire*.
+* **Devenir du sacrifice :** **Remboursé avec intérêt** (les 10 PI sont restituées augmentées de 5 PI, soit 15 PI récupérées) en cas de **Succès**. **Perdu** en cas d'échec, la banque saisissant la garantie.
+* **Récompense en cas de Succès :** 3 XP, restitution de 15 PI au total, et un artefact rare.
+* **Conséquences en cas d'Échec :** Les 10 PI sont saisies et le banquier inscrit le groupe au registre des insolvables : malus de `-2` aux tests de Charisme pour le reste de la run.
+
+---
+
+### Défi 50 : Le Coffre du Geôlier Aveugle
+* **Étage recommandé :** 8 à 10
+* **Type de Défi :** Sans sacrifice (Épreuve de discrétion en temps limité)
+* **Sacrifice requis :** Aucun.
+* **Description :** Un geôlier colossal et aveugle dort la tête posée sur un coffre-fort, une clé d'os pendue à son cou par une chaîne de 10 feet. Sa respiration régulière laisse au groupe 3 rounds avant son réveil.
+* **Résolution de l'épreuve :**
+  - **Voie des compétences :** Test de Dextérité (Discrétion) DD 19 pour approcher, puis test de Dextérité (Escamotage) DD 18 pour subtiliser la clé et ouvrir le coffre, le tout en 3 rounds maximum.
+  - **Voie de la magie :** Utilisation d'un sort de *Silence* combiné à *Main du mage*, ou d'*Invisibilité* supérieure.
+* **Devenir du sacrifice :** N/A (Aucun sacrifice).
+* **Récompense en cas de Succès :** 3 XP et un artefact rare, sans avoir réveillé le geôlier.
+* **Conséquences en cas d'Échec :** Le geôlier se réveille en rugissant : chaque personnage subit `3d8` dégâts nécrotiques et le groupe subit un désavantage à son prochain test d'initiative en combat.
+
+---
+
 ## 4. Conclusion
 
-Ce catalogue enrichi de **35 défis** respecte avec une rigueur absolue toutes les règles et contraintes d'INFERNITY :
+Ce catalogue enrichi de **50 défis** respecte avec une rigueur absolue toutes les règles et contraintes d'INFERNITY :
 1. **Couverture complète des 10 étages du donjon** (de l'étage 1 à 10).
 2. **Les 3 types de sacrifices** (Artefacts, Vital/PV, Pièces Infernales) et l'absence de sacrifice sont clairement intégrés et différenciés.
 3. **Le devenir du sacrifice** est explicité pour chaque défi (certains sont remboursés ou multipliés en cas de succès, d'autres sont perdus à jamais, et tous sont perdus en cas d'échec).
